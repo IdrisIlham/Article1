@@ -1,0 +1,29 @@
+:root{
+--primary:#4f46e5;
+--accent:#22d3ee;
+--bg:#f8fafc;
+--text:#1e293b;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Verdana, Geneva,sans-serif;
+}
+body{
+    background:var(--bg);
+    color:var(--text);
+    line-height: 1.6;
+}
+header{
+    background:linear-gradient(90deg,
+    var(--primary), var(--accent));
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+h1{
+    color: #4f46e5;
+    text-align:center;
+}
